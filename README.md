@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Aliha Noor 👋
 
-<!--
-**alihanoor192026/alihanoor192026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Computer Science Graduate | Aspiring Frontend Developer & QA Engineer
 
-Here are some ideas to get you started:
+I'm a Computer Science graduate with a passion for technology and continuous learning. I'm currently building my skills in Frontend Development and Software Testing while seeking internship opportunities to gain hands-on industry experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+
+* React.js
+* HTML & CSS
+* Java
+* SQL
+* Git & GitHub
+* Software Testing (QA)
+
+## 🎯 Career Goal
+
+To start my career in software development by learning from experienced teams, contributing to real-world projects, and growing as a Frontend Developer or QA Engineer.
+
+## 📫 Connect with Me
+
+* LinkedIn: www.linkedin.com/in/aliha-noor-908a44417
